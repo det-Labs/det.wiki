@@ -90,3 +90,9 @@ Supported destination formats include:
 `det` includes native row-level quarantine capabilities:
 - **Pre-flight & Post-flight Audits**: Validate `not_null`, `unique`, `accepted_values`, `expression`, and custom SQL rules.
 - **Row-Level Quarantine**: Route violating rows to `_quarantine_<model>` sinks while allowing conforming rows to proceed downstream, preventing entire pipeline crashes due to isolated dirty records.
+
+---
+
+| ⬅️ Previous Page | 🏠 Overview | Next Page ➡️ |
+| :--- | :---: | ---: |
+| [**← Core Directives & Architecture**](Core-Directives-&-Architecture) | [**Wiki Index**](Home) | [**Cloud Lakehouse Connectors ➔**](Cloud-Lakehouse-Connectors) |

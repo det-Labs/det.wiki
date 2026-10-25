@@ -53,3 +53,9 @@ A major upcoming enhancement is **in-editor SQL autocompletion** powered by a li
 - **PyPI Package**: [`pip install det-core`](https://pypi.org/project/det-core/)
 - **Main Codebase**: [det-Labs/det on GitHub](https://github.com/det-Labs/det)
 - **Issue Tracker**: [GitHub Issues](https://github.com/det-Labs/det/issues)
+
+---
+
+| 🏠 Overview | Next Page ➡️ |
+| :--- | ---: |
+| **det Wiki Home** | [**Quickstart & Installation ➔**](Quickstart-&-Installation) |
